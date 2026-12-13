@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 12+ always shows a system splash first. Make it a plain white screen so it
+         hands over to SplashActivity (which draws the real logo) without a second logo. -->
+    <style name="Theme.InfoKampus.Splash">
+        <item name="android:windowBackground">@color/surface</item>
+        <item name="android:windowSplashScreenBackground">@color/surface</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/transparent_icon</item>
+    </style>
+</resources>
